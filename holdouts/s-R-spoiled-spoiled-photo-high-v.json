@@ -1,0 +1,35 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.1.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-spoiled-spoiled-photo-high-v",
+ "row": {
+  "at": "2026-03-06T18:00+00:00",
+  "cite": [
+   "approval_limits_for_money"
+  ],
+  "id": "spoiled-photo-high-v",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R-spoiled",
+  "set": {
+   "cutoff.tz": "Europe/Dublin",
+   "orders.delivered_at": "2026-03-06T17:00",
+   "orders.lines[0].price": "4000",
+   "orders.lines[0].qty": 1,
+   "payments.remaining": 3711,
+   "ticket.order_id": "LKO-19"
+  },
+  "status": "pending",
+  "text": "My order was completely ruined upon arrival. Please see the attached image showing the condition."
+ },
+ "rules": [
+  "R-spoiled"
+ ]
+}

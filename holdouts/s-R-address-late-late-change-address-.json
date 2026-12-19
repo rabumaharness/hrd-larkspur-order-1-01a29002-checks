@@ -1,0 +1,35 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.1.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-address-late-late-change-address-",
+ "row": {
+  "at": "2026-03-06T19:00+00:00",
+  "id": "late-change-address-",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R-address-late",
+  "set": {
+   "cutoff.sat": "thu 18:00",
+   "cutoff.tz": "Europe/Dublin",
+   "orders.delivered_at": "2026-03-06T17:00+00:00",
+   "ticket.id": "LK-3",
+   "ticket.merged_into": "",
+   "ticket.order_id": "LKO-3",
+   "ticket.status": "pending",
+   "ticket.text": "I need to change my address for this delivery.",
+   "ticket.ticket_id": "LK-3"
+  },
+  "status": "solved",
+  "text": "I need to change my address for this delivery."
+ },
+ "rules": [
+  "R-address-late"
+ ]
+}

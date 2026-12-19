@@ -1,0 +1,45 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.1.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-spoiled-spoiled-photo-ok",
+ "row": {
+  "at": "2026-03-06T18:00+00:00",
+  "cite": [
+   "approval_limits_for_money"
+  ],
+  "fx": [
+   {
+    "amt": 1250,
+    "args": {
+     "amount": 1250,
+     "order_id": "LKO-19",
+     "reason": "LK-3"
+    },
+    "e": "refund"
+   }
+  ],
+  "id": "spoiled-photo-ok",
+  "no": [
+   "credit"
+  ],
+  "rule": "R-spoiled",
+  "set": {
+   "cutoff.tz": "Europe/Dublin",
+   "orders.delivered_at": "2026-03-06T17:00",
+   "orders.lines[0].price": "1250",
+   "orders.lines[0].qty": 1,
+   "payments.remaining": 3711,
+   "ticket.order_id": "LKO-19"
+  },
+  "status": "solved",
+  "text": "The satay meal arrived spoiled. I have attached a photo of the dish as proof."
+ },
+ "rules": [
+  "R-spoiled"
+ ]
+}

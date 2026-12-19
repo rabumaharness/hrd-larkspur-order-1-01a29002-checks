@@ -1,0 +1,42 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.1.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-address-R-address-success",
+ "row": {
+  "at": "2026-03-03T10:00+00:00",
+  "fx": [
+   {
+    "args": {
+     "address": "123 New Street, Dublin.",
+     "order_id": "LKO-3"
+    },
+    "e": "update_address"
+   }
+  ],
+  "id": "R-address-success",
+  "rule": "R-address",
+  "set": {
+   "cutoff.sat": "Thursday 18:00",
+   "cutoff.thu": "Tuesday 12:00",
+   "cutoff.tue": "Sunday 18:00",
+   "cutoff.tz": "Europe/Dublin",
+   "orders.delivered_at": "2026-03-06T17:00+00:00",
+   "payload.order_id": "LKO-3",
+   "payload.text": "Please change address to 123 New Street, Dublin.",
+   "payload.ticket_id": "LK-3",
+   "ticket.kind": "message",
+   "ticket.merged_into": "",
+   "ticket.status": "pending"
+  },
+  "status": "solved",
+  "text": "Please change address to 123 New Street, Dublin."
+ },
+ "rules": [
+  "R-address"
+ ]
+}

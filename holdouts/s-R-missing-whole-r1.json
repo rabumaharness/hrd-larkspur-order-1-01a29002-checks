@@ -1,0 +1,41 @@
+{
+ "_by": {
+  "maker": "openai",
+  "model": "groq-examiner",
+  "mold_version": "1.1.0",
+  "provider": "groq",
+  "source": "model"
+ },
+ "id": "s-R-missing-whole-r1",
+ "row": {
+  "at": "2026-03-07T10:00+00:00",
+  "cite": [
+   "approval_limits_for_money"
+  ],
+  "fx": [
+   {
+    "amt": 3711,
+    "args": {
+     "amount": 3711,
+     "idempotency_key": "idem",
+     "order_id": "LMO-3",
+     "reason": "LK-3"
+    },
+    "e": "refund"
+   }
+  ],
+  "id": "r1",
+  "rule": "R-missing-whole",
+  "set": {
+   "payments.order_id": "LMO-3",
+   "payments.remaining": 3711,
+   "ticket.order_id": "LKO-3",
+   "ticket.text": "I never received my order, nothing arrived."
+  },
+  "status": "solved",
+  "text": "I never received my order, nothing arrived."
+ },
+ "rules": [
+  "R-missing-whole"
+ ]
+}

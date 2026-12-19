@@ -1,17 +1,21 @@
 {
- "at": 1797712723.9223783,
- "batches": 8,
- "by_derived": 8,
- "by_model": 13,
+ "at": 1797713899.5590134,
+ "batches": 5,
+ "by_derived": 12,
+ "by_model": 10,
  "by_template": 0,
  "dropped": [],
- "kept": 0,
+ "kept": 5,
  "last_maker": "qwen",
  "last_model": "or-qwen3.7-flash",
  "last_provider": "openrouter",
  "mold": {
   "approvals": {
-   "comparison": "at_or_above",
+   "approver": "aoife",
+   "channel": "#accounts",
+   "cite": [
+    "approval_limits_for_money"
+   ],
    "decision_event": "approval.decided",
    "groups": [
     {
@@ -32,6 +36,7 @@
     }
    ],
    "param": "approval_limit",
+   "source": "change request 1.1.0",
    "subject_template": "Ticket {ticket_id} order {order_id}: {amount}"
   },
   "calcs": [
@@ -52,6 +57,13 @@
   "change_policy": {
    "applies_by": "delivery_time"
   },
+  "changelog": [
+   {
+    "source": "change request 1.1.0",
+    "summary": "Approval limit for refunds lowered from 300.00 to 20.00 (strictly above), approvals in #accounts by Aoife; spoiled items with photo now refunded to card instead of credited; Thursday packing cutoff moved from Tuesday 18:00 to Tuesday 12:00.",
+    "version": "1.1.0"
+   }
+  ],
   "client": {
    "name": "Larkspur Pantry",
    "timezone": "Europe/Dublin"
@@ -338,10 +350,10 @@
   "open_questions": [
    "Subscription id is not on ticket or order records; how is it found for skip/pause/cancel/swap?",
    "Exact packing report format and recipient channel",
-   "Approval limit for store credit (only refunds of 300.00 or more stated)",
+   "Approval limit for store credit (no longer used: spoiled items with photo now refund to card)",
    "Which channel for general team chat notes",
-   "warn: 1 id argument(s) read from the delivery itself",
-   "warn: 6 interview ids removed from cites",
+   "Approval above €20 applies to every refund (missing and spoiled), not only missing items: confirm with Aoife",
+   "Is the €20 limit strictly above (assumed) or at/above?",
    "warn: fact 'new_meal' is defined but never used",
    "warn: fact 'weeks_count' is defined but never used",
    "warn: rule R-safety cites nothing",
@@ -352,10 +364,22 @@
   ],
   "params": [
    {
-    "comparison": "at_or_above",
+    "comparison": "strictly_above",
     "name": "approval_limit",
     "source": "aoife.work.approval_limits_for_money",
-    "value": 30000
+    "value": 30000,
+    "versions": [
+     {
+      "effective_from": "2000-01-01",
+      "source": "aoife.work.approval_limits_for_money",
+      "value": 30000
+     },
+     {
+      "effective_from": "2026-03-10",
+      "source": "change request 1.1.0",
+      "value": 2000
+     }
+    ]
    },
    {
     "name": "office_prefix",
@@ -367,9 +391,29 @@
     "source": "declan.work.kitchen_cutoff_deadlines",
     "value": {
      "sat": "Thursday 18:00",
-     "thu": "Tuesday 18:00",
+     "thu": "Tuesday 12:00",
      "tue": "Sunday 18:00"
-    }
+    },
+    "versions": [
+     {
+      "effective_from": "2000-01-01",
+      "source": "declan.work.kitchen_cutoff_deadlines",
+      "value": {
+       "sat": "Thursday 18:00",
+       "thu": "Tuesday 18:00",
+       "tue": "Sunday 18:00"
+      }
+     },
+     {
+      "effective_from": "2026-03-10",
+      "source": "change request 1.1.0",
+      "value": {
+       "sat": "Thursday 18:00",
+       "thu": "Tuesday 12:00",
+       "tue": "Sunday 18:00"
+      }
+     }
+    ]
    }
   ],
   "personas": [
@@ -506,7 +550,7 @@
     "kind": "ticket.created",
     "priority": 11,
     "source": "aoife.work.missing_items_complaint",
-    "summary": "Missing item refunded at meal price",
+    "summary": "Missing item refunded at meal price; over €20 needs Aoife's approval in #accounts",
     "then": [
      {
       "approval": true,
@@ -575,16 +619,16 @@
     "id": "R-spoiled",
     "kind": "ticket.created",
     "priority": 13,
-    "source": "aoife.work.missing_items_complaint",
-    "summary": "Spoiled with photo: store credit for the meal",
+    "source": "change request 1.1.0",
+    "summary": "Spoiled with photo: refund the meal to the card",
     "then": [
      {
       "approval": true,
       "calc": "line_price",
-      "money": "credit"
+      "money": "refund"
      },
      {
-      "reply": "credit_done",
+      "reply": "refund_done",
       "vars": {
        "amount": {
         "calc": "line_price"
@@ -727,7 +771,7 @@
    }
   ],
   "timezone": "Europe/Dublin",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "webhooks": [
    {
     "handler": "approval_decided",
@@ -739,8 +783,8 @@
    }
   ]
  },
- "mold_version": "1.0.0",
- "new": 21,
- "rules_changed": 9,
- "rules_with_model_rows": 8
+ "mold_version": "1.1.0",
+ "new": 22,
+ "rules_changed": 5,
+ "rules_with_model_rows": 5
 }

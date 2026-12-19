@@ -2,11 +2,11 @@
  "_by": {
   "maker": "qwen",
   "model": "or-qwen3.7-flash",
-  "mold_version": "1.0.0",
+  "mold_version": "1.1.0",
   "provider": "openrouter",
   "source": "model"
  },
- "id": "s-R-missing-line-ml-clear-refund",
+ "id": "s-R-missing-line-row-clear-refund",
  "row": {
   "at": "2026-03-06T17:00+00:00",
   "cite": [
@@ -17,23 +17,18 @@
     "amt": 1250,
     "args": {
      "amount": 1250,
-     "order_id": "LMO-3",
+     "order_id": "LKO-3",
      "reason": "LK-3"
     },
     "e": "refund"
    }
   ],
-  "id": "ml-clear-refund",
+  "id": "row-clear-refund",
   "no": [
    "credit"
   ],
   "rule": "R-missing-line",
   "set": {
-   "cutoff.sat": "thu 18:00",
-   "cutoff.thu": "tue 18:00",
-   "cutoff.tue": "sun 18:00",
-   "cutoff.tz": "Europe/Dublin",
-   "helpdesk.ticket_ids": [],
    "orders.address": "(hidden)",
    "orders.customer": "cust-lko-19",
    "orders.delivered_at": "2026-03-06T17:00",

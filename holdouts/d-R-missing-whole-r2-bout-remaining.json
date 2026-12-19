@@ -1,0 +1,23 @@
+{
+ "_by": {
+  "from": "groq-examiner",
+  "mold_version": "1.1.0",
+  "source": "derived"
+ },
+ "id": "d-R-missing-whole-r2-bout-remaining",
+ "row": {
+  "at": "2026-03-07T10:00+00:00",
+  "id": "r2-bout-remaining",
+  "not_rule": "R-missing-whole",
+  "set": {
+   "payments.order_id": "LMO-3",
+   "payments.remaining": 0,
+   "ticket.order_id": "LKO-3",
+   "ticket.text": "The whole order never came, I got nothing."
+  },
+  "text": "The whole order never came, I got nothing."
+ },
+ "rules": [
+  "R-missing-whole"
+ ]
+}

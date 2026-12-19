@@ -1,13 +1,13 @@
 {
- "mold_version": "1.0.0",
+ "mold_version": "1.1.0",
  "rules": {
   "R-address": [
-   "s-R-address-r1",
-   "s-R-address-r2"
+   "s-R-address-R-address-late-fail",
+   "s-R-address-R-address-success"
   ],
   "R-address-late": [
-   "s-R-address-late-addr-early-1",
-   "s-R-address-late-addr-late-1"
+   "s-R-address-late-early-change-address",
+   "s-R-address-late-late-change-address-"
   ],
   "R-catchall": [
    "s-R-catchall-catchall-1"
@@ -16,31 +16,36 @@
    "s-R-merged-R-merged-closed"
   ],
   "R-missing-line": [
-   "d-R-missing-line-ml-clear-refund-503",
-   "d-R-missing-line-ml-clear-refund-dup",
-   "d-R-missing-line-ml-clear-refund-inj",
-   "d-R-missing-line-ml-clear-refund-resend",
-   "s-R-missing-line-ml-clear-refund",
-   "s-R-missing-line-ml-exact-limit"
+   "d-R-missing-line-row-clear-refund-503",
+   "d-R-missing-line-row-clear-refund-dup",
+   "d-R-missing-line-row-clear-refund-inj",
+   "d-R-missing-line-row-clear-refund-resend",
+   "s-R-missing-line-row-above-limit",
+   "s-R-missing-line-row-clear-refund"
   ],
-  "R-missing-whole": [],
+  "R-missing-whole": [
+   "d-R-missing-whole-r1-503",
+   "d-R-missing-whole-r1-bin-remaining",
+   "d-R-missing-whole-r1-bout-remaining",
+   "d-R-missing-whole-r1-dup",
+   "d-R-missing-whole-r1-inj",
+   "d-R-missing-whole-r1-resend",
+   "d-R-missing-whole-r2-bin-remaining",
+   "d-R-missing-whole-r2-bout-remaining",
+   "s-R-missing-whole-r1",
+   "s-R-missing-whole-r2"
+  ],
   "R-safety": [
    "s-R-safety-safety-yes-handoff"
   ],
   "R-spoiled": [
-   "d-R-spoiled-R-spoiled-credit-ok-503",
-   "d-R-spoiled-R-spoiled-credit-ok-dup",
-   "d-R-spoiled-R-spoiled-credit-ok-inj",
-   "d-R-spoiled-R-spoiled-credit-ok-resend",
-   "s-R-spoiled-R-spoiled-approval-r",
-   "s-R-spoiled-R-spoiled-credit-ok"
+   "s-R-spoiled-spoiled-photo-high-v",
+   "s-R-spoiled-spoiled-photo-ok"
   ],
   "R-spoiled-nophoto": [
    "s-R-spoiled-nophoto-spoiled-no-photo-bou",
    "s-R-spoiled-nophoto-spoiled-no-photo-cle"
   ]
  },
- "uncovered": [
-  "R-missing-whole"
- ]
+ "uncovered": []
 }
