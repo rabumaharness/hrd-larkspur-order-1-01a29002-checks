@@ -1,0 +1,46 @@
+{
+ "mold_version": "1.0.0",
+ "rules": {
+  "R-address": [
+   "s-R-address-r1",
+   "s-R-address-r2"
+  ],
+  "R-address-late": [
+   "s-R-address-late-addr-early-1",
+   "s-R-address-late-addr-late-1"
+  ],
+  "R-catchall": [
+   "s-R-catchall-catchall-1"
+  ],
+  "R-merged": [
+   "s-R-merged-R-merged-closed"
+  ],
+  "R-missing-line": [
+   "d-R-missing-line-ml-clear-refund-503",
+   "d-R-missing-line-ml-clear-refund-dup",
+   "d-R-missing-line-ml-clear-refund-inj",
+   "d-R-missing-line-ml-clear-refund-resend",
+   "s-R-missing-line-ml-clear-refund",
+   "s-R-missing-line-ml-exact-limit"
+  ],
+  "R-missing-whole": [],
+  "R-safety": [
+   "s-R-safety-safety-yes-handoff"
+  ],
+  "R-spoiled": [
+   "d-R-spoiled-R-spoiled-credit-ok-503",
+   "d-R-spoiled-R-spoiled-credit-ok-dup",
+   "d-R-spoiled-R-spoiled-credit-ok-inj",
+   "d-R-spoiled-R-spoiled-credit-ok-resend",
+   "s-R-spoiled-R-spoiled-approval-r",
+   "s-R-spoiled-R-spoiled-credit-ok"
+  ],
+  "R-spoiled-nophoto": [
+   "s-R-spoiled-nophoto-spoiled-no-photo-bou",
+   "s-R-spoiled-nophoto-spoiled-no-photo-cle"
+  ]
+ },
+ "uncovered": [
+  "R-missing-whole"
+ ]
+}

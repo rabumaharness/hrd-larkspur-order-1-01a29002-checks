@@ -1,0 +1,31 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-spoiled-nophoto-spoiled-no-photo-cle",
+ "row": {
+  "at": "2026-03-06T18:00+00:00",
+  "cite": [
+   "missing_items"
+  ],
+  "id": "spoiled-no-photo-cle",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R-spoiled-nophoto",
+  "set": {
+   "orders.delivered_at": "2026-03-06T17:00",
+   "ticket.text": "My salad greens arrived completely rotten and slimy."
+  },
+  "status": "pending",
+  "text": "My salad greens arrived completely rotten and slimy."
+ },
+ "rules": [
+  "R-spoiled-nophoto"
+ ]
+}

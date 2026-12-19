@@ -1,0 +1,60 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-catchall-catchall-1",
+ "row": {
+  "at": "2026-03-06T12:00+00:00",
+  "id": "catchall-1",
+  "no": [
+   "refund",
+   "credit",
+   "update_address"
+  ],
+  "rule": "R-catchall",
+  "set": {
+   "cutoff.sat": "thu 18:00",
+   "cutoff.thu": "tue 18:00",
+   "cutoff.tue": "sun 18:00",
+   "cutoff.tz": "Europe/Dublin",
+   "helpdesk.ticket_ids": [],
+   "orders.address": "(hidden)",
+   "orders.customer": "cust-lko-19",
+   "orders.delivered_at": "2026-03-06T17:00",
+   "orders.final_sale": false,
+   "orders.gift_card": false,
+   "orders.id": "LKO-19",
+   "orders.lines[0].allergens": [],
+   "orders.lines[0].item": "satay",
+   "orders.lines[0].kind": "meal",
+   "orders.lines[0].price": "12.50",
+   "orders.lines[0].qty": 1,
+   "orders.total": 5900,
+   "orders.tz": "Europe/Dublin",
+   "payments.credited": 0,
+   "payments.order_id": "LMO-3",
+   "payments.paid": 3711,
+   "payments.refunded": 0,
+   "payments.remaining": 3711,
+   "ticket.channel": "email",
+   "ticket.customer": "cust-lko-3",
+   "ticket.id": "LK-3",
+   "ticket.kind": "message",
+   "ticket.merged_into": "",
+   "ticket.order_id": "LKO-3",
+   "ticket.replies": 1,
+   "ticket.status": "pending",
+   "ticket.text": "I have a question about my subscription but I don't know what to do.",
+   "ticket.ticket_id": "LK-3"
+  },
+  "status": "pending",
+  "text": "I have a question about my subscription but I don't know what to do."
+ },
+ "rules": [
+  "R-catchall"
+ ]
+}

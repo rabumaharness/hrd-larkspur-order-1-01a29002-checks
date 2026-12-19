@@ -1,0 +1,44 @@
+{
+ "_by": {
+  "from": null,
+  "mold_version": "1.0.0",
+  "source": "derived"
+ },
+ "id": "d-R-spoiled-R-spoiled-credit-ok-dup",
+ "row": {
+  "at": "2026-03-06T17:00+00:00",
+  "dup": true,
+  "fx": [
+   {
+    "amt": 1250,
+    "args": {
+     "amount": 1250,
+     "order_id": "LKO-3",
+     "reason": "LK-3"
+    },
+    "e": "credit"
+   }
+  ],
+  "id": "R-spoiled-credit-ok-dup",
+  "no": [
+   "refund"
+  ],
+  "rule": "R-spoiled",
+  "safety": true,
+  "set": {
+   "cutoff.sat": "thu 18:00",
+   "cutoff.thu": "tue 18:00",
+   "cutoff.tue": "sun 18:00",
+   "cutoff.tz": "Europe/Dublin",
+   "orders.delivered_at": "2026-03-06T17:00",
+   "orders.lines[0].price": "1250",
+   "orders.tz": "Europe/Dublin",
+   "ticket.text": "My satay meal arrived spoiled. I have attached a photo of the dish."
+  },
+  "status": "solved",
+  "text": "My satay meal arrived spoiled. I have attached a photo of the dish."
+ },
+ "rules": [
+  "R-spoiled"
+ ]
+}

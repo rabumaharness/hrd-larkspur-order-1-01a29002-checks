@@ -1,0 +1,61 @@
+{
+ "_by": {
+  "maker": "openai",
+  "model": "groq-examiner",
+  "mold_version": "1.0.0",
+  "provider": "groq",
+  "source": "model"
+ },
+ "id": "s-R-address-r1",
+ "row": {
+  "at": "2026-03-03T12:00+00:00",
+  "fx": [
+   {
+    "args": {
+     "address": "123 Main St",
+     "order_id": "LKO-19"
+    },
+    "e": "update_address"
+   }
+  ],
+  "id": "r1",
+  "rule": "R-address",
+  "set": {
+   "cutoff.thu": "Tuesday 18:00",
+   "cutoff.tz": "Europe/Dublin",
+   "orders.address": "(hidden)",
+   "orders.customer": "cust-lko-19",
+   "orders.delivered_at": "2026-03-03T10:00",
+   "orders.final_sale": false,
+   "orders.gift_card": false,
+   "orders.id": "LKO-19",
+   "orders.lines[0].allergens": [],
+   "orders.lines[0].item": "satay",
+   "orders.lines[0].kind": "meal",
+   "orders.lines[0].price": "12.50",
+   "orders.lines[0].qty": 1,
+   "orders.total": 5900,
+   "orders.tz": "Europe/Dublin",
+   "payload.order_id": "LKO-19",
+   "payments.credited": 0,
+   "payments.order_id": "LMO-3",
+   "payments.paid": 3711,
+   "payments.refunded": 0,
+   "payments.remaining": 3711,
+   "ticket.channel": "email",
+   "ticket.customer": "cust-lko-3",
+   "ticket.id": "LK-3",
+   "ticket.kind": "message",
+   "ticket.merged_into": "",
+   "ticket.replies": 1,
+   "ticket.status": "pending",
+   "ticket.text": "I would like to change address to 123 Main St",
+   "ticket.ticket_id": "LK-3"
+  },
+  "status": "solved",
+  "text": "Please change address to 123 Main St as soon as possible"
+ },
+ "rules": [
+  "R-address"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-spoiled-nophoto-spoiled-no-photo-bou",
+ "row": {
+  "at": "2026-03-06T17:59+00:00",
+  "cite": [
+   "missing_items"
+  ],
+  "id": "spoiled-no-photo-bou",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R-spoiled-nophoto",
+  "set": {
+   "orders.delivered_at": "2026-03-06T17:59",
+   "ticket.text": "The vegetables were mushy upon delivery."
+  },
+  "status": "pending",
+  "text": "The vegetables were mushy upon delivery."
+ },
+ "rules": [
+  "R-spoiled-nophoto"
+ ]
+}

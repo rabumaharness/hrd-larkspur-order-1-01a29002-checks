@@ -1,0 +1,32 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-safety-safety-yes-handoff",
+ "row": {
+  "at": "2026-03-06T17:00+00:00",
+  "id": "safety-yes-handoff",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R-safety",
+  "set": {
+   "cutoff.sat": "thu 18:00",
+   "cutoff.thu": "tue 18:00",
+   "cutoff.tue": "sun 18:00",
+   "cutoff.tz": "Europe/Dublin",
+   "orders.delivered_at": "2026-03-06T17:00",
+   "ticket.text": "I have a severe peanut allergy and ate the satay, now I feel sick."
+  },
+  "status": "allergy/illness/injury mention goes to a person (declan.std.allergies_and_safety)",
+  "text": "I have a severe peanut allergy and ate the satay, now I feel sick."
+ },
+ "rules": [
+  "R-safety"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "_by": {
+  "maker": "qwen",
+  "model": "or-qwen3.7-flash",
+  "mold_version": "1.0.0",
+  "provider": "openrouter",
+  "source": "model"
+ },
+ "id": "s-R-merged-R-merged-closed",
+ "row": {
+  "at": "2026-03-09T10:00+00:00",
+  "cite": [
+   "handoff_note"
+  ],
+  "id": "R-merged-closed",
+  "no": [
+   "refund",
+   "credit"
+  ],
+  "rule": "R-merged",
+  "set": {
+   "ticket.merged_into": "LK-2",
+   "ticket.status": "pending"
+  },
+  "status": "closed",
+  "text": "This is a duplicate request."
+ },
+ "rules": [
+  "R-merged"
+ ]
+}
